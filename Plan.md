@@ -285,3 +285,110 @@ Stores customer order information.
 - Order_Status
 
 ### 9.5 Order Details Table
+Stores individual products associated with each order.
+
+**Fields:**
+- Order_Detail_ID
+- Order_ID
+- Product_ID
+- Quantity
+- Price
+
+## 10. Development and Testing Order
+
+The application development process will be divided into six phases.
+
+### Phase 1 – Planning and Requirement Analysis
+- Identify the application requirements.
+- Finalize the website pages and features.
+- Understand the user flow.
+- Design basic wireframes.
+- Prepare the project folder structure.
+
+### Phase 2 – Frontend Development
+- Create HTML pages for all sections.
+- Design the website using CSS.
+- Add JavaScript functionality.
+- Create reusable UI components.
+- Make the website responsive for different devices.
+
+### Phase 3 – Backend Development
+- Configure the Python Flask application.
+- Establish the MySQL database connection.
+- Develop user registration and login functionality.
+- Implement product management.
+- Develop shopping cart functionality.
+- Implement checkout and order management.
+
+### Phase 4 – Frontend and Backend Integration
+- Connect frontend pages with Flask routes.
+- Connect application forms with the database.
+- Implement user authentication.
+- Integrate product search and filtering.
+- Connect shopping cart and checkout functionality.
+- Verify data communication between frontend and backend.
+
+### Phase 5 – Testing and Debugging
+- Test user registration and login.
+- Test product search and filtering.
+- Check product details.
+- Test Add to Cart functionality.
+- Verify quantity updates and price calculations.
+- Validate checkout forms.
+- Test order placement and order history.
+- Check website responsiveness.
+- Identify and fix errors and bugs.
+
+### Phase 6 – Deployment and Documentation
+- Complete the application development.
+- Perform final testing.
+- Prepare project documentation.
+- Upload the project to GitHub.
+- Create a detailed README file.
+- Deploy the application if required.
+
+## 11. Testing Requirements
+
+The following testing methods will be performed:
+
+| Testing Type | Purpose |
+|---|---|
+| Unit Testing | Test individual application functions |
+| Functional Testing | Verify that all features work correctly |
+| Integration Testing | Check frontend, backend, and database connections |
+| Validation Testing | Check form inputs and error messages |
+| Security Testing | Verify authentication and data protection |
+| UI Testing | Check page layouts and user interface |
+| Responsive Testing | Check the website on different screen sizes |
+| User Acceptance Testing | Verify the overall user experience |
+
+## 12. Expected Outcome
+
+The expected outcome of this project is a fully functional and responsive Online Shopping Website named **ShopEase**.
+
+The application will provide users with a simple and convenient shopping experience. Users will be able to create accounts, log in, browse products, search for items, view product details, add products to their shopping cart, place orders, and view their order history.
+
+The website will provide easy navigation, proper form validation, secure user authentication, and efficient database management.
+
+## 13. Future Enhancements
+
+The following features can be added in future versions:
+
+- Online payment gateway integration.
+- Product reviews and ratings.
+- Wishlist functionality.
+- Order tracking.
+- Discount coupons and promotional offers.
+- Email notifications.
+- Admin dashboard.
+- Product recommendation system.
+- User feedback and support system.
+- Multiple payment options.
+
+## 14. Conclusion
+
+ShopEase is designed to provide a simple, convenient, and user-friendly online shopping experience. This planning document defines the application requirements, page descriptions, reusable UI components, navigation flow, functional requirements, database structure, and development process.
+
+By following this step-by-step development plan, the application can be developed systematically and tested effectively.
+
+**Note:** This document focuses only on application planning. Application code will be developed after completing the planning phase.
